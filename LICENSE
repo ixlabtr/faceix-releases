@@ -1,0 +1,25 @@
+Copyright (c) 2026 ixlab.tr (ixlabtr). Tüm Hakları Saklıdır / All Rights Reserved.
+
+Bu yazılım ve kaynak kodları özel (proprietary) mülkiyettir.
+Telif hakkı sahibinin açık ve yazılı izni olmaksızın bu yazılımın, kaynak kodlarının
+veya belgelerinin tamamının ya da bir kısmının kopyalanması, çoğaltılması,
+değiştirilmesi, dağıtılması, yayımlanması, alt lisanslanması, ticari ya da
+ticari olmayan amaçlarla kullanılması kesinlikle yasaktır.
+
+-------------------------------------------------------------------------------
+
+Proprietary Software License — All Rights Reserved
+
+This software and its source code are the proprietary property of ixlab.tr (ixlabtr).
+Without prior express written permission from the copyright holder, any copying,
+reproduction, modification, distribution, publication, sublicensing, or use of
+this software, its source code, or its documentation, in whole or in part, for
+commercial or non-commercial purposes, is strictly prohibited.
+
+-------------------------------------------------------------------------------
+
+Üçüncü Taraf Bileşenler / Third-Party Components:
+Bu projede kullanılan üçüncü taraf açık kaynak kütüphaneler ve yapay zekâ
+modelleri kendi lisans koşullarına tabidir. Ayrıntılar için `LICENSES.md`
+dosyasına bakınız.
+
